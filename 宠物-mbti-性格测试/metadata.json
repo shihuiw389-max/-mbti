@@ -1,0 +1,6 @@
+{
+  "name": "宠物 MBTI 性格测试",
+  "description": "一款专为宠物设计的、极具趣味与铲屎官黑话的 MBTI 性格测试单页面 H5 应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
